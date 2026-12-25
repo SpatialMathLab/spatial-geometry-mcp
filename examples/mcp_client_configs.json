@@ -1,0 +1,30 @@
+{
+  "_comment": "Copy the matching block into Claude Desktop, Cursor (.cursor/mcp.json), or VS Code (.vscode/mcp.json) to connect to the stateless Spatial Math Lab 3D Geometry Verifier.",
+  "claude_desktop": {
+    "mcpServers": {
+      "spatial-geometry-verifier": {
+        "command": "npx",
+        "args": [
+          "-y",
+          "mcp-remote",
+          "https://mcp.spatialmathlab.com/mcp"
+        ]
+      }
+    }
+  },
+  "cursor": {
+    "mcpServers": {
+      "spatial-geometry-verifier": {
+        "url": "https://mcp.spatialmathlab.com/mcp"
+      }
+    }
+  },
+  "vscode_github_copilot": {
+    "servers": {
+      "spatial-geometry-verifier": {
+        "type": "http",
+        "url": "https://mcp.spatialmathlab.com/mcp"
+      }
+    }
+  }
+}

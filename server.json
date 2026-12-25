@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.spatialmathlab/spatial-geometry-verifier",
+  "title": "Spatial Math Lab Deterministic 3D Geometry Verifier",
+  "description": "Stateless 3D geometry verifier: cube nets, paper folding & hidden blocks (ages 8-11). Zero login.",
+  "version": "1.0.0",
+  "websiteUrl": "https://go.spatialmathlab.com/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.spatialmathlab.com/mcp"
+    }
+  ]
+}
